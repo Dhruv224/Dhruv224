@@ -3,7 +3,7 @@
 <img src="./banner.svg" alt="Dhruv Prajapati banner" width="100%"/>
 
 <a href="https://github.com/Dhruv224"><img src="https://komarev.com/ghpvc/?username=Dhruv224&label=Profile%20views&color=58a6ff&style=flat-square" alt="profile views"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/dhruv-p-prajapati/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:prajapatidhruv224@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Full+Stack+AI+Engineer+%40+Bacancy+Technology;Creating+AI+Agents+with+Python%2C+LangChain+%26+LangGraph;Building+scalable+React+%26+Node.js+Products;Designing+event-driven+microservices;Fintech+%7C+Fitness+%7C+Healthcare" alt="Typing SVG"/>
@@ -80,6 +80,7 @@
         <li>No-code <b>report builder</b> (AG Grid) for non-technical teams</li>
         <li>Salesforce migration cut from <b>7 days → under 1 day (85% faster)</b></li>
         <li>Fuzzy search + autocomplete with <b>MongoDB Atlas Search</b></li>
+        <br/>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -90,6 +91,7 @@
         <li>Gateway, Auth, Inventory, Cart, Order and Payment services with <b>database-per-service</b></li>
         <li><b>Saga</b> pattern for distributed transactions, <b>Outbox</b> for reliable events</li>
         <li>gRPC for sync calls, RabbitMQ for async events, Redis caching</li>
+        <br/>
       </ul>
     </td>
   </tr>
@@ -102,6 +104,7 @@
         <li>Dynamic <b>blueprint builder</b> for multi-week training plans</li>
         <li>Configurable landing pages, dynamic forms, client and coach management</li>
         <li>Onboarding with plan selection and payment setup</li>
+        <br/>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -111,6 +114,7 @@
         <br/>
         <li>Led the Inbox Management feature: link or create orders from messages</li>
         <li>Manage clients, patients and physicians in one place</li>
+        <br/>
       </ul>
     </td>
   </tr>
