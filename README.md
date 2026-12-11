@@ -6,7 +6,7 @@
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:prajapatidhruv224@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%40+Bacancy+Technology;Building+scalable+React+%26+Node.js+products;Designing+event-driven+microservices;Fintech+%7C+Fitness+%7C+Healthcare" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Full+Stack+AI+Engineer+%40+Bacancy+Technology;Creating+AI+Agents+with+Python%2C+LangChain+%26+LangGraph;Building+scalable+React+%26+Node.js+Products;Designing+event-driven+microservices;Fintech+%7C+Fitness+%7C+Healthcare" alt="Typing SVG"/>
 
 </div>
 
@@ -75,6 +75,7 @@
       <h3>📧 LyftUp Fintech</h3>
       <sub><code>React</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>Atlas Search</code> · <code>Mailgun</code></sub>
       <ul>
+        <br/>
         <li>Email/SMS sequence engine: <b>3,000+ emails/day</b> via Mailgun with CRON scheduling and delivery tracking</li>
         <li>No-code <b>report builder</b> (AG Grid) for non-technical teams</li>
         <li>Salesforce migration cut from <b>7 days → under 1 day (85% faster)</b></li>
@@ -85,6 +86,7 @@
       <h3>🛒 E-Commerce Microservices</h3>
       <sub><code>Node.js</code> · <code>TypeScript</code> · <code>gRPC</code> · <code>RabbitMQ</code> · <code>Redis</code> · <code>Stripe</code></sub>
       <ul>
+        <br/>
         <li>Gateway, Auth, Inventory, Cart, Order and Payment services with <b>database-per-service</b></li>
         <li><b>Saga</b> pattern for distributed transactions, <b>Outbox</b> for reliable events</li>
         <li>gRPC for sync calls, RabbitMQ for async events, Redis caching</li>
@@ -94,8 +96,9 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🏋️ FitTrack</h3>
-      <sub><code>React</code> · <code>MUI</code> · <code>TanStack Query</code> · <code>AG Grid</code> · <code>Redux Toolkit</code></sub>
+      <sub><code>React</code> · <code>MUI</code> · <code>TanStack Query</code> · <code>AG Grid</code> · <code>Redux Toolkit</code></sub><br/>
       <ul>
+        <br/>
         <li>Dynamic <b>blueprint builder</b> for multi-week training plans</li>
         <li>Configurable landing pages, dynamic forms, client and coach management</li>
         <li>Onboarding with plan selection and payment setup</li>
@@ -105,6 +108,7 @@
       <h3>🩺 Healthcare Inbox Management</h3>
       <sub><code>React</code> · <code>JavaScript</code></sub>
       <ul>
+        <br/>
         <li>Led the Inbox Management feature: link or create orders from messages</li>
         <li>Manage clients, patients and physicians in one place</li>
       </ul>
