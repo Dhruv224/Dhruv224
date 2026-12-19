@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Dhruv Prajapati banner" width="100%"/>
+<img src="./assets/banner.svg" alt="Dhruv Prajapati banner" width="100%"/>
 
 <a href="https://github.com/Dhruv224"><img src="https://komarev.com/ghpvc/?username=Dhruv224&label=Profile%20views&color=58a6ff&style=flat-square" alt="profile views"/></a>
 <a href="https://www.linkedin.com/in/dhruv-p-prajapati/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -43,8 +43,6 @@ I'm open to interesting full-stack and backend roles, collaborations, and chats 
 ---
 
 ## 🛠️ Tech Stack
-
-> Hover over any icon to see its name.
 
 **🐍 AI & Python**
 
